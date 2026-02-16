@@ -1,0 +1,710 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\webconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:webconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\repositories\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:repositories\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\repositories\\dbinitializerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:repositories\\dbinitializerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\repositories\\consumerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:repositories\\consumerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\models\\customexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:models\\customexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\models\\consumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:models\\consumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\interfaces\\istudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:interfaces\\istudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\interfaces\\idbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:interfaces\\idbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\interfaces\\iconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:interfaces\\iconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\data\\sqlitedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:data\\sqlitedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\data\\logindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:data\\logindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\controllers\\consumercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:controllers\\consumercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\consumer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\consumer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\consumer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\consumer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\consumer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\consumer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\migrations\\sqlitedb\\20250508223855_addconsumertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:migrations\\sqlitedb\\20250508223855_addconsumertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\home\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\home\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\consumer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\consumer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\consumer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\consumer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\views\\shared\\customerror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:views\\shared\\customerror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\migrations\\20250508073522_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:migrations\\20250508073522_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:aspnetcore_db.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\migrations\\sqlitedb\\20250508234205_removeshippingaddressfromconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:migrations\\sqlitedb\\20250508234205_removeshippingaddressfromconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|c:\\users\\manqoba ntiwane\\desktop\\aspnetcore_db\\aspnetcore_db\\aspnetcore_db\\migrations\\sqlitedb\\20250508225326_updateconsumerwithbuyerfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF2D37D-A3B8-471F-9C7C-5A02C313F950}|ASPNETCore_DB.csproj|solutionrelative:migrations\\sqlitedb\\20250508225326_updateconsumerwithbuyerfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 205,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBInitializerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Repositories\\DBInitializerRepo.cs",
+              "RelativeDocumentMoniker": "Repositories\\DBInitializerRepo.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Repositories\\DBInitializerRepo.cs",
+              "RelativeToolTip": "Repositories\\DBInitializerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T21:00:19.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:59:54.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:30:42.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Repositories\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "Repositories\\StudentRepo.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Repositories\\StudentRepo.cs",
+              "RelativeToolTip": "Repositories\\StudentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:30:42.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaginatedList.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\PaginatedList.cs",
+              "RelativeDocumentMoniker": "PaginatedList.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\PaginatedList.cs",
+              "RelativeToolTip": "PaginatedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:30:42.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:30:42.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebConstants.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\WebConstants.cs",
+              "RelativeDocumentMoniker": "WebConstants.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\WebConstants.cs",
+              "RelativeToolTip": "WebConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:38:27.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomExceptionFilter.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\CustomExceptionFilter.cs",
+              "RelativeDocumentMoniker": "Models\\CustomExceptionFilter.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\CustomExceptionFilter.cs",
+              "RelativeToolTip": "Models\\CustomExceptionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:59:48.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IStudent.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Interfaces\\IStudent.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IStudent.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Interfaces\\IStudent.cs",
+              "RelativeToolTip": "Interfaces\\IStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:59:25.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IDBInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Interfaces\\IDBInitializer.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IDBInitializer.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Interfaces\\IDBInitializer.cs",
+              "RelativeToolTip": "Interfaces\\IDBInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:59:19.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Interfaces\\IConsumer.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IConsumer.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Interfaces\\IConsumer.cs",
+              "RelativeToolTip": "Interfaces\\IConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:59:12.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsumerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Repositories\\ConsumerRepo.cs",
+              "RelativeDocumentMoniker": "Repositories\\ConsumerRepo.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Repositories\\ConsumerRepo.cs",
+              "RelativeToolTip": "Repositories\\ConsumerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T20:36:08.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ConsumerController.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Controllers\\ConsumerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ConsumerController.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Controllers\\ConsumerController.cs",
+              "RelativeToolTip": "Controllers\\ConsumerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:37:52.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T11:26:06.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:30:42.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Consumer.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\Consumer.cs",
+              "RelativeDocumentMoniker": "Models\\Consumer.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Models\\Consumer.cs",
+              "RelativeToolTip": "Models\\Consumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T20:06:07.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Consumer\\Details.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Details.cshtml",
+              "RelativeToolTip": "Views\\Consumer\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-09T07:00:30.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Data\\LoginDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\LoginDBContext.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Data\\LoginDBContext.cs",
+              "RelativeToolTip": "Data\\LoginDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T06:18:05.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SQLiteDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Data\\SQLiteDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\SQLiteDBContext.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Data\\SQLiteDBContext.cs",
+              "RelativeToolTip": "Data\\SQLiteDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:30:42.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Consumer\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Consumer\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-09T07:01:18.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Consumer\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Consumer\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-09T06:57:51.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-07T17:30:42.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-07T17:30:42.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Student\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-07T17:30:42.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20250508223855_AddConsumerTable.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\SQLiteDB\\20250508223855_AddConsumerTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\SQLiteDB\\20250508223855_AddConsumerTable.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\SQLiteDB\\20250508223855_AddConsumerTable.cs",
+              "RelativeToolTip": "Migrations\\SQLiteDB\\20250508223855_AddConsumerTable.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T22:38:55.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Shop.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Home\\Shop.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Shop.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Home\\Shop.cshtml",
+              "RelativeToolTip": "Views\\Home\\Shop.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHMAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T11:27:55.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-09T15:06:23.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Consumer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Index.cshtml",
+              "RelativeToolTip": "Views\\Consumer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-09T07:02:54.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Consumer\\Create.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Consumer\\Create.cshtml",
+              "RelativeToolTip": "Views\\Consumer\\Create.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-08T22:56:56.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwC4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-07T17:30:42.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-07T17:30:42.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CustomError.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Shared\\CustomError.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\CustomError.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Shared\\CustomError.cshtml",
+              "RelativeToolTip": "Views\\Shared\\CustomError.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-07T17:30:42.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-08T12:37:49.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-09T09:02:52.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-08T21:13:23.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAuwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T18:28:06.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20250508234205_RemoveShippingAddressFromConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\SQLiteDB\\20250508234205_RemoveShippingAddressFromConsumer.cs",
+              "RelativeDocumentMoniker": "Migrations\\SQLiteDB\\20250508234205_RemoveShippingAddressFromConsumer.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\SQLiteDB\\20250508234205_RemoveShippingAddressFromConsumer.cs",
+              "RelativeToolTip": "Migrations\\SQLiteDB\\20250508234205_RemoveShippingAddressFromConsumer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T23:42:05.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250508225326_UpdateConsumerWithBuyerFields.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\SQLiteDB\\20250508225326_UpdateConsumerWithBuyerFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\SQLiteDB\\20250508225326_UpdateConsumerWithBuyerFields.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\SQLiteDB\\20250508225326_UpdateConsumerWithBuyerFields.cs",
+              "RelativeToolTip": "Migrations\\SQLiteDB\\20250508225326_UpdateConsumerWithBuyerFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T22:53:26.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20250508073522_CreateIdentitySchema.cs",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\20250508073522_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250508073522_CreateIdentitySchema.cs",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\Migrations\\20250508073522_CreateIdentitySchema.cs",
+              "RelativeToolTip": "Migrations\\20250508073522_CreateIdentitySchema.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAqwN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T07:35:22.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-05-08T07:44:29.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-07T17:30:42.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ASPNETCore_DB.csproj",
+              "DocumentMoniker": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB.csproj",
+              "RelativeDocumentMoniker": "ASPNETCore_DB.csproj",
+              "ToolTip": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB.csproj",
+              "RelativeToolTip": "ASPNETCore_DB.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-07T17:30:42.589Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

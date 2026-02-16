@@ -1,0 +1,573 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\ASPNETCore_DB.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ASPNETCore_DB.wcrzcwynsl.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\LinkBook.png",
+      "PackagePath": "staticwebassets\\LinkBook.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\css\\tiny-slider.css",
+      "PackagePath": "staticwebassets\\css\\tiny-slider.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\0a0fd44f-edc7-4cf1-8ac6-23ab9e4551ef.jpg",
+      "PackagePath": "staticwebassets\\images\\0a0fd44f-edc7-4cf1-8ac6-23ab9e4551ef.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\0dcf7db0-b204-45fd-878c-53de393adf85.jpeg",
+      "PackagePath": "staticwebassets\\images\\0dcf7db0-b204-45fd-878c-53de393adf85.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\0fb02170-6ad0-414c-84b2-bbc0a15e51c9.jpg",
+      "PackagePath": "staticwebassets\\images\\0fb02170-6ad0-414c-84b2-bbc0a15e51c9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\27e42e8b-efa5-47cb-bb98-732db22c5a77.png",
+      "PackagePath": "staticwebassets\\images\\27e42e8b-efa5-47cb-bb98-732db22c5a77.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\2b275f35-00c3-44f8-a14f-cfef7e02b9ac.png",
+      "PackagePath": "staticwebassets\\images\\2b275f35-00c3-44f8-a14f-cfef7e02b9ac.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\335266a7-2aec-4b7d-b453-c020fad62e8e.png",
+      "PackagePath": "staticwebassets\\images\\335266a7-2aec-4b7d-b453-c020fad62e8e.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\44b3435a-b6fb-43f0-a0db-e47ecf2803e5.png",
+      "PackagePath": "staticwebassets\\images\\44b3435a-b6fb-43f0-a0db-e47ecf2803e5.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\472767732_523367750754567_4705980863202647012_n.jpg",
+      "PackagePath": "staticwebassets\\images\\472767732_523367750754567_4705980863202647012_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\479177006_547202608371081_972575525292278350_n.jpg",
+      "PackagePath": "staticwebassets\\images\\479177006_547202608371081_972575525292278350_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\481036723_556973754060633_8856598670237533980_n.jpg",
+      "PackagePath": "staticwebassets\\images\\481036723_556973754060633_8856598670237533980_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\55fd92d3-f250-48ca-9df7-3521db85162b.png",
+      "PackagePath": "staticwebassets\\images\\55fd92d3-f250-48ca-9df7-3521db85162b.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\57dfb4ab-a9b0-460f-baa8-805f3abf3cf6.jpg",
+      "PackagePath": "staticwebassets\\images\\57dfb4ab-a9b0-460f-baa8-805f3abf3cf6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\6033a962-4acd-4599-ab34-4b42ec88338c.jpeg",
+      "PackagePath": "staticwebassets\\images\\6033a962-4acd-4599-ab34-4b42ec88338c.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\73e66900-30da-480e-93e3-cfd3acff3416.jpg",
+      "PackagePath": "staticwebassets\\images\\73e66900-30da-480e-93e3-cfd3acff3416.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\8ce954c9-100e-4c4c-88ff-e9b4d83901ea.jpg",
+      "PackagePath": "staticwebassets\\images\\8ce954c9-100e-4c4c-88ff-e9b4d83901ea.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\9ee093bc-1646-4fe7-bd01-68d82ef9f2c2.jpg",
+      "PackagePath": "staticwebassets\\images\\9ee093bc-1646-4fe7-bd01-68d82ef9f2c2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\9fe202a2-aefa-41fd-8905-1ce08e4727e7.jpeg",
+      "PackagePath": "staticwebassets\\images\\9fe202a2-aefa-41fd-8905-1ce08e4727e7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\DefaultPic.png",
+      "PackagePath": "staticwebassets\\images\\DefaultPic.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\a5737ca4-8bc2-4afb-9852-96c30c0e6089.jpg",
+      "PackagePath": "staticwebassets\\images\\a5737ca4-8bc2-4afb-9852-96c30c0e6089.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\ae4f82c7-e472-4477-a080-77069f5cf2df.jpeg",
+      "PackagePath": "staticwebassets\\images\\ae4f82c7-e472-4477-a080-77069f5cf2df.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\back2school.jpeg",
+      "PackagePath": "staticwebassets\\images\\back2school.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\bag.svg",
+      "PackagePath": "staticwebassets\\images\\bag.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\bb57d518-9b74-40be-8497-f9dfd7d2b6b0.png",
+      "PackagePath": "staticwebassets\\images\\bb57d518-9b74-40be-8497-f9dfd7d2b6b0.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\bowl-2.png",
+      "PackagePath": "staticwebassets\\images\\bowl-2.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\bowl-3.png",
+      "PackagePath": "staticwebassets\\images\\bowl-3.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\c4e52233-72bc-4895-bb2a-e7dcf282cb83.jpg",
+      "PackagePath": "staticwebassets\\images\\c4e52233-72bc-4895-bb2a-e7dcf282cb83.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\carousal1.jpg",
+      "PackagePath": "staticwebassets\\images\\carousal1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\carousal2.jpg",
+      "PackagePath": "staticwebassets\\images\\carousal2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\carousal3.jpg",
+      "PackagePath": "staticwebassets\\images\\carousal3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\cart.svg",
+      "PackagePath": "staticwebassets\\images\\cart.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\couch.png",
+      "PackagePath": "staticwebassets\\images\\couch.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\cross.svg",
+      "PackagePath": "staticwebassets\\images\\cross.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\dots-green.svg",
+      "PackagePath": "staticwebassets\\images\\dots-green.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\dots-light.svg",
+      "PackagePath": "staticwebassets\\images\\dots-light.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\dots-yellow.svg",
+      "PackagePath": "staticwebassets\\images\\dots-yellow.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\e5e60b3b-eb56-4780-94fb-f2ce26e11dc8.png",
+      "PackagePath": "staticwebassets\\images\\e5e60b3b-eb56-4780-94fb-f2ce26e11dc8.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\envelope-outline.svg",
+      "PackagePath": "staticwebassets\\images\\envelope-outline.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\fa4bc07a-f4f8-44d5-a4d5-5f3b2e22df72.jpeg",
+      "PackagePath": "staticwebassets\\images\\fa4bc07a-f4f8-44d5-a4d5-5f3b2e22df72.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\flashsale.jpeg",
+      "PackagePath": "staticwebassets\\images\\flashsale.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\img-grid-1.jpg",
+      "PackagePath": "staticwebassets\\images\\img-grid-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\img-grid-2.jpg",
+      "PackagePath": "staticwebassets\\images\\img-grid-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\img-grid-3.jpg",
+      "PackagePath": "staticwebassets\\images\\img-grid-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\person-1.jpg",
+      "PackagePath": "staticwebassets\\images\\person-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\person-1.png",
+      "PackagePath": "staticwebassets\\images\\person-1.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\person_1.jpg",
+      "PackagePath": "staticwebassets\\images\\person_1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\person_2.jpg",
+      "PackagePath": "staticwebassets\\images\\person_2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\person_3.jpg",
+      "PackagePath": "staticwebassets\\images\\person_3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\person_4.jpg",
+      "PackagePath": "staticwebassets\\images\\person_4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\pngwing.com.png",
+      "PackagePath": "staticwebassets\\images\\pngwing.com.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\post-1.jpg",
+      "PackagePath": "staticwebassets\\images\\post-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\post-2.jpg",
+      "PackagePath": "staticwebassets\\images\\post-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\post-3.jpg",
+      "PackagePath": "staticwebassets\\images\\post-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\product-1.png",
+      "PackagePath": "staticwebassets\\images\\product-1.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\product-2.png",
+      "PackagePath": "staticwebassets\\images\\product-2.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\product-3.png",
+      "PackagePath": "staticwebassets\\images\\product-3.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\promo2.jpeg",
+      "PackagePath": "staticwebassets\\images\\promo2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\return.svg",
+      "PackagePath": "staticwebassets\\images\\return.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\sofa.png",
+      "PackagePath": "staticwebassets\\images\\sofa.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\st1.png",
+      "PackagePath": "staticwebassets\\images\\st1.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\st2.png",
+      "PackagePath": "staticwebassets\\images\\st2.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\st3.png",
+      "PackagePath": "staticwebassets\\images\\st3.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\st4.png",
+      "PackagePath": "staticwebassets\\images\\st4.png"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\statpromo.jpeg",
+      "PackagePath": "staticwebassets\\images\\statpromo.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\statpromo1.jpeg",
+      "PackagePath": "staticwebassets\\images\\statpromo1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\support.svg",
+      "PackagePath": "staticwebassets\\images\\support.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\truck.svg",
+      "PackagePath": "staticwebassets\\images\\truck.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\user.svg",
+      "PackagePath": "staticwebassets\\images\\user.svg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\images\\why-choose-us-img.jpg",
+      "PackagePath": "staticwebassets\\images\\why-choose-us-img.jpg"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\js\\custom.js",
+      "PackagePath": "staticwebassets\\js\\custom.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\js\\tiny-slider.js",
+      "PackagePath": "staticwebassets\\js\\tiny-slider.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\MANQOBA NTIWANE\\Desktop\\ASPNETCore_DB\\ASPNETCore_DB\\ASPNETCore_DB\\wwwroot\\scss\\style.scss",
+      "PackagePath": "staticwebassets\\scss\\style.scss"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.ASPNETCore_DB.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.ASPNETCore_DB.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.ASPNETCore_DB.props",
+      "PackagePath": "build\\ASPNETCore_DB.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.ASPNETCore_DB.props",
+      "PackagePath": "buildMultiTargeting\\ASPNETCore_DB.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.ASPNETCore_DB.props",
+      "PackagePath": "buildTransitive\\ASPNETCore_DB.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
